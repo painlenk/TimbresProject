@@ -1,0 +1,20 @@
+[
+    {
+        "musica": "slash",
+        "guitarra": "les paul",
+        "ganho": "8",
+        "graves": "5",
+        "medios": "1",
+        "agudos": "6",
+        "id": 1
+    },
+    {
+        "musica": "elton jhon",
+        "guitarra": "piano",
+        "ganho": "5",
+        "graves": "5",
+        "medios": "5",
+        "agudos": "5",
+        "id": 2
+    }
+]
